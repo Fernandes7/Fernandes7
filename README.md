@@ -162,6 +162,7 @@ flowchart LR
 ## ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [FireBase Push Notification for Android JetPack Compose 2026](https://medium.com/@fernooxplozd/firebase-push-notification-for-android-jetpack-compose-2026-42dafc00302d?source=rss-b5eeb3a2c5b5------2)
 - [“Did the SDK Finish?” How We Fixed Our Android SDK’s Response Callback](https://medium.com/@fernooxplozd/did-the-sdk-finish-how-we-fixed-our-android-sdks-response-callback-0de754ab77ac?source=rss-b5eeb3a2c5b5------2)
 <!-- BLOG-POST-LIST:END -->
 
